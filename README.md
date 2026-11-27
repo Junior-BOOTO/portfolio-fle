@@ -147,3 +147,10 @@ Les dossiers d’assistants publient une documentation et parfois un exemple de 
 ## Ma vie d’hier, d’aujourd’hui et de demain au Canada
 
 Au niveau A2, l’apprenant prépare un portfolio multimédia en six missions et le présente lors d’une soutenance en français. [Ouvrir le cahier de projet (PDF, 10 pages)](projets/ma-vie-au-canada-a2/Projet_FLE_A2_Ma_vie_au_Canada.pdf).
+
+### Les cahiers B1 à C2 de la collection
+
+- B1 · [Bienvenue dans ma ville ! (PDF)](projets/ma-vie-au-canada/Projet_FLE_B1_Bienvenue_dans_ma_ville.pdf)
+- B2 · [Ma ville, nos choix (PDF)](projets/ma-vie-au-canada/Projet_FLE_B2_Ma_ville_nos_choix.pdf)
+- C1 · [Habiter entre deux cultures (PDF)](projets/ma-vie-au-canada/Projet_FLE_C1_Habiter_entre_deux_cultures.pdf)
+- C2 · [Chez soi, selon qui ? (PDF)](projets/ma-vie-au-canada/Projet_FLE_C2_Chez_soi_selon_qui.pdf)
