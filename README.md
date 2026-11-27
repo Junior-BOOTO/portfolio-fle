@@ -143,3 +143,7 @@ Les dossiers d’assistants publient une documentation et parfois un exemple de 
 ## Empreintes sonores
 
 [Laboratoire de prononciation FLE A1](projets/empreintes-sonores/README.md) : six séances, guide enseignant, carnet illustré, diagnostic, portfolio sonore et studio local d’enregistrement. PDF et Word téléchargeables séparément. Statut : dispositif conçu, à expérimenter. Scripts modèles à enregistrer ; aucun MP3 modèle fourni.
+
+## Ma vie d’hier, d’aujourd’hui et de demain au Canada
+
+Au niveau A2, l’apprenant prépare un portfolio multimédia en six missions et le présente lors d’une soutenance en français. [Ouvrir le cahier de projet (PDF, 10 pages)](projets/ma-vie-au-canada-a2/Projet_FLE_A2_Ma_vie_au_Canada.pdf).
