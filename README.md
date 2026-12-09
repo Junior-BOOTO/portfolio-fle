@@ -158,3 +158,7 @@ Au niveau A2, l’apprenant prépare un portfolio multimédia en six missions et
 ## Un festival au Canada · FLE A1 à C2
 
 Six cahiers illustrés de dix pages. [Choisir un niveau et ouvrir le lecteur multimédia](https://junior-booto-fle.juniorbooto.chatgpt.site/projets/un-festival-au-canada/) · [Consulter les fichiers du projet](projets/un-festival-au-canada/).
+
+## Projets de français en trois séances · A1 à C2
+
+Six projets pour les cours privés avec scripts d’écoute, supports de lecture et grille de suivi. [Choisir un niveau](projets/projets-fle-a1-c2/README.md) · [Voir les projets sur le portfolio](https://junior-booto-fle.juniorbooto.chatgpt.site/projets-fle-a1-c2.html).
