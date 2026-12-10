@@ -6,6 +6,12 @@ Je conçois des activités où les apprenants utilisent le français pour accomp
 [Site professionnel](https://junior-booto-fle.juniorbooto.chatgpt.site) · [Profil et CV](https://github.com/Junior-BOOTO) · [English profile](https://github.com/Junior-BOOTO/Junior-BOOTO/blob/main/README.en.md) · [Catalogue complet](CATALOGUE.md) · [Python et données](https://github.com/Junior-BOOTO/python.skills)
 
 
+## BOOTO FLE PROJECT LAB · Cahiers de grammaire de 5e · cycle 4
+
+Six cahiers de projet couvrent les classes et fonctions, la phrase, le verbe, l’orthographe, le vocabulaire et l’écriture du récit. Chaque cahier propose six missions et une soutenance.
+
+[Télécharger les cahiers de grammaire](projets/booto-fle-project-lab-grammaire-5e/README.md) · [Voir sur le site](https://junior-booto-fle.juniorbooto.chatgpt.site/booto-fle-project-lab#grammaire-5e)
+
 ## BOOTO FLE PROJECT LAB · Cahiers de phonétique A1–A2
 
 Cinq cahiers de projet pour travailler la prononciation en situation. Chaque cahier propose six missions, des critères « Je peux… », des séries d’écoute à lire à voix haute et une soutenance.
