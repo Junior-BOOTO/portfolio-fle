@@ -114,6 +114,12 @@ Trois projets de portfolio documentés, un design bleu / turquoise / violet et d
 
 - [45 projets FLE · grades 1 à 5](projets/programmation-annuelle-pyp-2027/README.md) : neuf projets par grade, trois par trimestre, matrice annuelle, guides enseignants, fiches élèves, évaluations individuelles des quatre compétences et kits PDF/Word. Statut : projets conçus, à expérimenter en classe.
 
+## BOOTO FLE PROJECT LAB · Cahiers B1 à C1
+
+Dix cahiers à utiliser avec le manuel Le français en vrai ! Chaque cahier propose six missions, les quatre compétences, un portfolio et une soutenance de 30 minutes.
+
+[Consulter ou télécharger les cahiers](projets/booto-fle-project-lab/README.md) · [Voir la collection sur le site](https://junior-booto-fle.juniorbooto.chatgpt.site/booto-fle-project-lab.html)
+
 ## Projets complets
 
 - [FLE Learning Analytics](https://github.com/Junior-BOOTO/python.skills/tree/main/fle-learning-analytics) : analyse reproductible de données fictives pour relier évaluation et différenciation.
