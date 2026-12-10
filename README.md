@@ -6,6 +6,12 @@ Je conçois des activités où les apprenants utilisent le français pour accomp
 [Site professionnel](https://junior-booto-fle.juniorbooto.chatgpt.site) · [Profil et CV](https://github.com/Junior-BOOTO) · [English profile](https://github.com/Junior-BOOTO/Junior-BOOTO/blob/main/README.en.md) · [Catalogue complet](CATALOGUE.md) · [Python et données](https://github.com/Junior-BOOTO/python.skills)
 
 
+## BOOTO FLE PROJECT LAB · Cahiers de phonétique A1–A2
+
+Cinq cahiers de projet pour travailler la prononciation en situation. Chaque cahier propose six missions, des critères « Je peux… », des séries d’écoute à lire à voix haute et une soutenance.
+
+[Choisir un cahier de phonétique et télécharger le PDF](projets/booto-fle-project-lab-phonetique/README.md)
+
 ## BOOTO FLE PROJECT LAB · Cahiers B1 à C1
 
 Dix cahiers à utiliser avec le manuel Le français en vrai ! Chaque cahier propose six missions, les quatre compétences, un portfolio et une soutenance de 30 minutes.

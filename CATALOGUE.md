@@ -114,6 +114,12 @@ Trois projets de portfolio documentés, un design bleu / turquoise / violet et d
 
 - [45 projets FLE · grades 1 à 5](projets/programmation-annuelle-pyp-2027/README.md) : neuf projets par grade, trois par trimestre, matrice annuelle, guides enseignants, fiches élèves, évaluations individuelles des quatre compétences et kits PDF/Word. Statut : projets conçus, à expérimenter en classe.
 
+## BOOTO FLE PROJECT LAB · Cahiers de phonétique A1–A2
+
+Cinq cahiers de projet pour travailler la prononciation en situation. Chaque cahier propose six missions, des critères « Je peux… », des séries d’écoute à lire à voix haute et une soutenance.
+
+[Choisir un cahier de phonétique et télécharger le PDF](projets/booto-fle-project-lab-phonetique/README.md)
+
 ## BOOTO FLE PROJECT LAB · Cahiers B1 à C1
 
 Dix cahiers à utiliser avec le manuel Le français en vrai ! Chaque cahier propose six missions, les quatre compétences, un portfolio et une soutenance de 30 minutes.
