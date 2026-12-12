@@ -114,6 +114,12 @@ Trois projets de portfolio documentés, un design bleu / turquoise / violet et d
 
 - [45 projets FLE · grades 1 à 5](projets/programmation-annuelle-pyp-2027/README.md) : neuf projets par grade, trois par trimestre, matrice annuelle, guides enseignants, fiches élèves, évaluations individuelles des quatre compétences et kits PDF/Word. Statut : projets conçus, à expérimenter en classe.
 
+## BOOTO FLE PROJECT LAB · Jouer, communiquer, apprendre · Projets A1 à B1
+
+Neuf cahiers pour apprendre le français par le jeu, des activités d’accueil au projet interculturel. Chaque cahier propose six missions, des supports d’écoute et une soutenance.
+
+[Télécharger les neuf cahiers](projets/booto-fle-project-lab-jouer/README.md) · [Voir sur le site](https://junior-booto-fle.juniorbooto.chatgpt.site/booto-fle-project-lab#jouer)
+
 ## BOOTO FLE PROJECT LAB · Cahiers de grammaire de 5e · cycle 4
 
 Six cahiers de projet couvrent les classes et fonctions, la phrase, le verbe, l’orthographe, le vocabulaire et l’écriture du récit. Chaque cahier propose six missions et une soutenance.
