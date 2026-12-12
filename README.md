@@ -6,6 +6,12 @@ Je conçois des activités où les apprenants utilisent le français pour accomp
 [Site professionnel](https://junior-booto-fle.juniorbooto.chatgpt.site) · [Profil et CV](https://github.com/Junior-BOOTO) · [English profile](https://github.com/Junior-BOOTO/Junior-BOOTO/blob/main/README.en.md) · [Catalogue complet](CATALOGUE.md) · [Python et données](https://github.com/Junior-BOOTO/python.skills)
 
 
+## BOOTO FLE PROJECT LAB · Jeux faciles en français · Projets illustrés A1
+
+Huit cahiers illustrés pour travailler le vocabulaire de seize thèmes du quotidien. Chaque projet propose des cartes-images, six missions et une soutenance.
+
+[Télécharger les huit cahiers](projets/booto-fle-project-lab-jeux-faciles/README.md) · [Voir sur le site](https://junior-booto-fle.juniorbooto.chatgpt.site/booto-fle-project-lab#jeux-faciles)
+
 ## BOOTO FLE PROJECT LAB · Jouer, communiquer, apprendre · Projets A1 à B1
 
 Neuf cahiers pour apprendre le français par le jeu, des activités d’accueil au projet interculturel. Chaque cahier propose six missions, des supports d’écoute et une soutenance.
